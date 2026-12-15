@@ -1,0 +1,58 @@
+@page "/admin/donantes/nuevo"
+@model NuevoDonanteModel
+@{
+    ViewData["Title"] = "Registrar donante";
+}
+
+<h1>Registrar donante</h1>
+
+<form method="post" class="form" novalidate>
+    <div asp-validation-summary="All" class="error-summary" role="alert"></div>
+
+    <fieldset class="field" aria-describedby="tipo-error">
+        <legend>Tipo de donante (obligatorio)</legend>
+        <div class="field-check">
+            <input type="radio" id="tipo-individual" name="Input.Type" value="Individual" checked="@(Model.Input.Type == DonorType.Individual)">
+            <label for="tipo-individual">Persona física (DNI o NIE)</label>
+        </div>
+        <div class="field-check">
+            <input type="radio" id="tipo-juridico" name="Input.Type" value="Juridico" checked="@(Model.Input.Type == DonorType.Juridico)">
+            <label for="tipo-juridico">Persona jurídica (CIF)</label>
+        </div>
+        <span asp-validation-for="Input.Type" id="tipo-error" class="field-error"></span>
+    </fieldset>
+
+    <div class="field">
+        <label asp-for="Input.Name">Nombre o razón social (obligatorio)</label>
+        <input asp-for="Input.Name" autocomplete="name" aria-describedby="nombre-error">
+        <span asp-validation-for="Input.Name" id="nombre-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.LastNames">Apellidos (obligatorio para personas físicas)</label>
+        <input asp-for="Input.LastNames" autocomplete="family-name" aria-describedby="apellidos-error">
+        <span asp-validation-for="Input.LastNames" id="apellidos-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.Nif">NIF (obligatorio)</label>
+        <input asp-for="Input.Nif" aria-describedby="nif-error">
+        <span asp-validation-for="Input.Nif" id="nif-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.FiscalAddress">Domicilio fiscal (obligatorio)</label>
+        <input asp-for="Input.FiscalAddress" autocomplete="street-address" aria-describedby="domicilio-error">
+        <span asp-validation-for="Input.FiscalAddress" id="domicilio-error" class="field-error"></span>
+    </div>
+
+    <partial name="_PrivacyNotice" />
+
+    <div class="field field-check">
+        <input asp-for="Input.AcceptPrivacy" type="checkbox" aria-describedby="privacidad-error">
+        <label asp-for="Input.AcceptPrivacy">He leído y acepto la <a href="/politica-privacidad">Política de privacidad</a> (obligatorio)</label>
+        <span asp-validation-for="Input.AcceptPrivacy" id="privacidad-error" class="field-error"></span>
+    </div>
+
+    <button type="submit">Registrar donante</button>
+</form>

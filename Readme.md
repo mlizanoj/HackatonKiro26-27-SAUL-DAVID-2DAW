@@ -109,3 +109,17 @@ La evaluación ponderada se aplica a cada participante o pareja finalista sobre 
 | **Presentación** | 15 % | Claridad del pitch, demo con datos realistas y respuestas al jurado. |
 
 *Regla del núcleo obligatorio: la funcionalidad se valora sobre el núcleo obligatorio (hasta el 80 % de su peso). Las mejoras y el desafío completan el 20 % restante. Si el núcleo no funciona, las mejoras no puntúan.*
+
+## Arranque del prototipo (MVP)
+
+Requisitos: SDK de .NET 9 o superior en Windows 10/11 (usa el SQLite incluido en Windows, sin paquetes externos).
+
+```powershell
+$env:DONATIONS_ADMIN_USER = "admin"
+$env:DONATIONS_ADMIN_PASSWORD = "elija-una-clave-larga"
+dotnet run --project src/Donations.Web
+```
+
+Abra http://localhost:5080 y entre en **Acceder** con esas credenciales. Si no define las variables, en modo demostración el usuario es `admin` y la aplicación genera una contraseña aleatoria que muestra una sola vez en la consola al arrancar. La primera vez se cargan datos ficticios de demostraci�n (`Demo:Seed` en `appsettings.json`). La base de datos se guarda en `data/donations.db` y no se versiona.
+
+Flujo de la demo: Ficha de la entidad ? Donantes ? Donaciones ? Emitir certificado ? Imprimir.

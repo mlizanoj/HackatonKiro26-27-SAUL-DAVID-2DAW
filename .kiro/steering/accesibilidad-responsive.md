@@ -4,7 +4,7 @@ inclusion: always
 
 # Accesibilidad (WCAG 2.1 AA) y diseño responsive
 
-Estos criterios se aplican a **cada pantalla, formulario y componente** que se genere. Son el mínimo obligatorio del reto (requisitos 7 y 8).
+Estos criterios se aplican a **cada pantalla, formulario y componente** que se genere. Son el mínimo obligatorio del reto (requisitos 8 y 9).
 
 ## Estructura y semántica
 - `<html lang="es">` en todas las páginas. `<title>` único y descriptivo: `Página – Nombre de la entidad`.

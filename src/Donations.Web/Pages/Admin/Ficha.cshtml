@@ -1,0 +1,59 @@
+@page "/admin/ficha"
+@model FichaModel
+@{
+    ViewData["Title"] = "Ficha de la entidad";
+}
+
+<h1>Ficha de la entidad</h1>
+
+@if (Model.Saved)
+{
+    <p class="status" role="status">Ficha guardada.</p>
+}
+
+<form method="post" class="form" novalidate>
+    <div asp-validation-summary="All" class="error-summary" role="alert"></div>
+
+    <div class="field">
+        <label asp-for="Input.Name">Denominación (obligatorio)</label>
+        <input asp-for="Input.Name" autocomplete="organization" aria-describedby="nombre-error">
+        <span asp-validation-for="Input.Name" id="nombre-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.Nif">NIF (obligatorio)</label>
+        <input asp-for="Input.Nif" aria-describedby="nif-error">
+        <span asp-validation-for="Input.Nif" id="nif-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.Address">Domicilio (obligatorio)</label>
+        <input asp-for="Input.Address" autocomplete="street-address" aria-describedby="domicilio-error">
+        <span asp-validation-for="Input.Address" id="domicilio-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.ContactEmail">Correo de contacto (obligatorio)</label>
+        <input asp-for="Input.ContactEmail" type="email" autocomplete="email" aria-describedby="correo-error">
+        <span asp-validation-for="Input.ContactEmail" id="correo-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.Mission">Misión (obligatorio)</label>
+        <textarea asp-for="Input.Mission" rows="3" aria-describedby="mision-error"></textarea>
+        <span asp-validation-for="Input.Mission" id="mision-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.Purpose">Destino de las donaciones, tal como aparecerá en el certificado (obligatorio)</label>
+        <textarea asp-for="Input.Purpose" rows="3" aria-describedby="destino-error"></textarea>
+        <span asp-validation-for="Input.Purpose" id="destino-error" class="field-error"></span>
+    </div>
+
+    <div class="field field-check">
+        <input asp-for="Input.Ley49Acogida" type="checkbox">
+        <label asp-for="Input.Ley49Acogida">La entidad está acogida al régimen fiscal de la Ley 49/2002</label>
+    </div>
+
+    <button type="submit">Guardar ficha</button>
+</form>

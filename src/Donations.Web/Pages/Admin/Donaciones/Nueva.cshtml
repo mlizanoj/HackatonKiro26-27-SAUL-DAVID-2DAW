@@ -1,0 +1,48 @@
+@page "/admin/donaciones/nueva"
+@model NuevaDonacionModel
+@{
+    ViewData["Title"] = "Registrar donación";
+}
+
+<h1>Registrar donación</h1>
+
+@if (Model.DonorOptions.Count == 0)
+{
+    <p>Antes de registrar una donación, <a href="/admin/donantes/nuevo">registre al donante</a>.</p>
+}
+else
+{
+    <form method="post" class="form" novalidate>
+        <div asp-validation-summary="All" class="error-summary" role="alert"></div>
+
+        <div class="field">
+            <label asp-for="Input.DonorId">Donante (obligatorio)</label>
+            <select asp-for="Input.DonorId" asp-items="Model.DonorOptions" aria-describedby="donante-error">
+                <option value="">Elija un donante</option>
+            </select>
+            <span asp-validation-for="Input.DonorId" id="donante-error" class="field-error"></span>
+        </div>
+
+        <div class="field">
+            <label asp-for="Input.DonatedOn">Fecha de la donación (obligatorio)</label>
+            <input asp-for="Input.DonatedOn" type="date" aria-describedby="fecha-error">
+            <span asp-validation-for="Input.DonatedOn" id="fecha-error" class="field-error"></span>
+        </div>
+
+        <div class="field">
+            <label asp-for="Input.Amount">Importe en euros, por ejemplo 25,50 (obligatorio)</label>
+            <input asp-for="Input.Amount" inputmode="decimal" aria-describedby="importe-error">
+            <span asp-validation-for="Input.Amount" id="importe-error" class="field-error"></span>
+        </div>
+
+        <div class="field">
+            <label asp-for="Input.PaymentMethod">Forma de pago (obligatorio)</label>
+            <select asp-for="Input.PaymentMethod" asp-items="Model.PaymentOptions" aria-describedby="pago-error">
+                <option value="">Elija una forma de pago</option>
+            </select>
+            <span asp-validation-for="Input.PaymentMethod" id="pago-error" class="field-error"></span>
+        </div>
+
+        <button type="submit">Registrar donación</button>
+    </form>
+}

@@ -1,0 +1,45 @@
+@page "/admin/donantes"
+@model DonantesIndexModel
+@{
+    ViewData["Title"] = "Donantes";
+}
+
+<h1>Donantes</h1>
+<p><a class="button" href="/admin/donantes/nuevo">Registrar donante</a></p>
+
+@if (Model.Created)
+{
+    <p class="status" role="status">Donante registrado.</p>
+}
+
+@if (Model.Donors.Count == 0)
+{
+    <p>Todavía no hay donantes registrados.</p>
+}
+else
+{
+    <div class="table-wrapper">
+        <table>
+            <caption>Donantes registrados (NIF parcialmente oculto)</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Nombre o razón social</th>
+                    <th scope="col">Tipo</th>
+                    <th scope="col">NIF</th>
+                    <th scope="col">Domicilio fiscal</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var donor in Model.Donors)
+                {
+                    <tr>
+                        <th scope="row" data-label="Nombre">@donor.FullName</th>
+                        <td data-label="Tipo">@(donor.Type == DonorType.Individual ? "Persona física" : "Persona jurídica")</td>
+                        <td data-label="NIF">@NifMasking.Mask(donor.Nif)</td>
+                        <td data-label="Domicilio">@donor.FiscalAddress</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

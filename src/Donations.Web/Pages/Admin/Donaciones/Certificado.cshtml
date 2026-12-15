@@ -1,0 +1,65 @@
+@page "/admin/donaciones/{id:int}/certificado"
+@model CertificadoModel
+@{
+    ViewData["Title"] = "Certificado de donación";
+}
+
+@if (Model.Document is null)
+{
+    <h1>Certificado de donación</h1>
+    <p class="notice" role="alert">@Model.ErrorMessage</p>
+    <p><a href="/admin/donaciones">Volver a las donaciones</a></p>
+}
+else
+{
+    var doc = Model.Document;
+    <article class="certificate">
+        <h1>Certificado de donación n.º @doc.Number</h1>
+        @if (Model.IsDemo)
+        {
+            <p class="demo-legend"><strong>@CertificateTexts.DemoLegend</strong></p>
+        }
+
+        <h2>Entidad donataria</h2>
+        <dl class="facts">
+            <dt>Denominación</dt>
+            <dd>@doc.Entity.Name</dd>
+            <dt>NIF</dt>
+            <dd>@doc.Entity.Nif</dd>
+            <dt>Domicilio</dt>
+            <dd>@doc.Entity.Address</dd>
+        </dl>
+        <p>@CertificateTexts.Mecenazgo</p>
+
+        <h2>Donante</h2>
+        <dl class="facts">
+            <dt>Nombre o razón social</dt>
+            <dd>@doc.Donor.Name</dd>
+            <dt>NIF</dt>
+            <dd>@doc.Donor.Nif</dd>
+            <dt>Domicilio fiscal</dt>
+            <dd>@doc.Donor.Address</dd>
+        </dl>
+
+        <h2>Donación</h2>
+        <dl class="facts">
+            <dt>Fecha</dt>
+            <dd>@doc.DonatedOn.ToString("dd/MM/yyyy")</dd>
+            <dt>Importe</dt>
+            <dd>@Money.Format(doc.AmountCents) €</dd>
+            <dt>Forma de pago</dt>
+            <dd>@doc.PaymentMethod.ToLabel()</dd>
+            <dt>Destino</dt>
+            <dd>@doc.Purpose</dd>
+        </dl>
+        <p>@CertificateTexts.Irrevocable</p>
+
+        <p class="issued">Emitido el @doc.IssuedAtUtc.ToLocalTime().ToString("dd/MM/yyyy").</p>
+
+        <p class="no-print">
+            <button type="button" id="imprimir">Imprimir certificado</button>
+            <a href="/admin/donaciones">Volver a las donaciones</a>
+        </p>
+    </article>
+    <script src="~/js/print.js" asp-append-version="true"></script>
+}

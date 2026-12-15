@@ -1,0 +1,833 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Crear la solución .NET 10 con un proyecto Razor Pages y un proyecto de pruebas con xUnit y FsCheck": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223396
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329260113
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329440653
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897253
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330933913
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330989948
+      },
+      {
+        "executionId": "84194ecc-d293-4ab8-91b2-c4ba47bcebf6",
+        "chatSessionId": "sess_0e470800-81af-49a0-a0ef-00e55025ea5e",
+        "timestamp": 1797331024364
+      }
+    ],
+    "1.2 Configurar EF Core con SQLite, con la ruta de la base de datos leída de la configuración local": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223481
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897365
+      }
+    ],
+    "1.3 Añadir un .gitignore que excluya ficheros de base de datos, secretos y configuración local": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223565
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329270719
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329419582
+      }
+    ],
+    "2.1 Implementar NifValidator para DNI, NIE y CIF": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223635
+      }
+    ],
+    "2.2 Implementar Money.TryParse y Money.Format con importes en céntimos": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223712
+      }
+    ],
+    "2.3 Escribir la prueba basada en propiedades de NifValidator (Property 1)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223782
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897760
+      }
+    ],
+    "2.4 Escribir la prueba basada en propiedades de Money (Property 2)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223850
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897888
+      }
+    ],
+    "2.5 Checkpoint: las pruebas de validación de NIF e importes pasan": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329223923
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897995
+      }
+    ],
+    "3.1 Definir las entidades EntityProfile, Donor, Donation, Certificate y AuditEntry, y el DbContext": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224014
+      }
+    ],
+    "3.2 Crear la migración inicial con las tablas de dominio y de Identity, claves únicas, restricciones CHECK e índices": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224090
+      },
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898216
+      }
+    ],
+    "3.3 Añadir los disparadores SQLite que impiden modificar y borrar donaciones con certificado emitido": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224155
+      }
+    ],
+    "3.4 Configurar ASP.NET Core Identity con bloqueo de 5 intentos fallidos durante 15 minutos y contraseñas con hash": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224223
+      }
+    ],
+    "3.5 Crear el Administrador inicial a partir de variables de entorno en el primer arranque": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224284
+      }
+    ],
+    "3.6 Checkpoint: la base de datos se crea y el inicio de sesión funciona en local": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224356
+      }
+    ],
+    "4.1 Implementar IEntityProfileService y la página /admin/ficha con validación de NIF": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224465
+      }
+    ],
+    "4.2 Crear la página de inicio pública con denominación, NIF y mención de la Ley 49/2002": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224540
+      }
+    ],
+    "4.3 Crear el layout común con enlaces al Aviso Legal y a la Política de Privacidad, y las páginas legales marcadas como borrador orientativo": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224604
+      }
+    ],
+    "5.1 Implementar IDonorService para el alta de Donantes Individuales y Jurídicos, con validación de NIF y control de duplicados": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224664
+      }
+    ],
+    "5.2 Validar el NIF antes de guardar los cambios en la modificación de Donantes": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224730
+      }
+    ],
+    "5.3 Crear el formulario de alta con información básica del tratamiento, Casilla de Aceptación desmarcada y fecha de aceptación": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224792
+      }
+    ],
+    "5.4 Rechazar el alta cuando la Casilla de Aceptación no está marcada, mostrando el motivo en la página": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224855
+      }
+    ],
+    "5.5 Registrar en el registro de auditoría las altas y modificaciones de Donantes": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329224915
+      }
+    ],
+    "5.6 Crear el listado y la página de edición de Donantes en el área de administración": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225004
+      }
+    ],
+    "6.1 Implementar IDonationService para registrar Donaciones con donante, fecha, importe y Forma de pago, y registrar la acción en auditoría": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225089
+      }
+    ],
+    "6.2 Crear el listado de Donaciones ordenado por fecha": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225155
+      }
+    ],
+    "6.3 Bloquear en el servicio la modificación de una Donación con certificado emitido, con mensaje de error": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225221
+      }
+    ],
+    "6.4 Escribir la prueba basada en propiedades de inmutabilidad de Donaciones (Property 6)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225293
+      }
+    ],
+    "7.1 Implementar CertificateBuilder con los datos obligatorios y las menciones de mecenazgo e irrevocabilidad de CertificateTexts": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225364
+      }
+    ],
+    "7.2 Escribir la prueba basada en propiedades de completitud del certificado (Property 3)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225435
+      }
+    ],
+    "7.3 Implementar la emisión del certificado con número correlativo dentro de una única transacción": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225505
+      }
+    ],
+    "7.4 Escribir la prueba basada en propiedades de numeración de certificados (Property 4)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225582
+      }
+    ],
+    "7.5 Implementar la reemisión idempotente que devuelve el certificado ya emitido": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225665
+      }
+    ],
+    "7.6 Escribir la prueba basada en propiedades de idempotencia de la emisión (Property 5)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225743
+      }
+    ],
+    "7.7 Bloquear la emisión y mostrar el motivo cuando la Entidad no está acogida a la Ley 49/2002": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225820
+      }
+    ],
+    "7.8 Crear la página imprimible del certificado con hoja de estilos de impresión": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225886
+      }
+    ],
+    "7.9 Checkpoint: el flujo de donación y certificado pasa sus pruebas": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329225984
+      }
+    ],
+    "8.1 Proteger el área de administración y redirigir al inicio de sesión cuando no hay sesión activa": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226054
+      }
+    ],
+    "8.2 Configurar cookies seguras y cierre de sesión tras 30 minutos de inactividad": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226124
+      }
+    ],
+    "8.3 Aplicar el token antifalsificación en los formularios y las cabeceras de seguridad en todas las respuestas": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226193
+      }
+    ],
+    "8.4 Aplicar foco visible, contraste mínimo de 4,5:1 y un enlace para saltar al contenido": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226266
+      }
+    ],
+    "8.5 Revisar las etiquetas de formulario, los textos alternativos, los encabezados y el idioma de cada página": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226365
+      }
+    ],
+    "8.6 Mostrar los errores de formulario como texto vinculado a su campo": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226445
+      }
+    ],
+    "8.7 Aplicar diseño mobile-first sin desplazamiento horizontal desde 320 píxeles y áreas de pulsación de 44 píxeles": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226526
+      }
+    ],
+    "9.1 Implementar la carga de datos de demostración con Donantes y Donaciones ficticios cuyo NIF es válido": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226604
+      }
+    ],
+    "9.2 Escribir las pruebas de integración del flujo completo: alta, donación y certificado imprimible": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226684
+      }
+    ],
+    "9.3 Escribir las pruebas de integración de seguridad: acceso protegido, bloqueo tras 5 intentos y token antifalsificación": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226784
+      }
+    ],
+    "9.4 Checkpoint: el núcleo obligatorio funciona en local con datos de demostración": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226862
+      }
+    ],
+    "10.1 Ejecutar el analizador de accesibilidad sobre las páginas públicas y de administración, y corregir las incidencias": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329226991
+      }
+    ],
+    "10.2 Comprobar con Playwright una ventana de 320 píxeles sin desplazamiento horizontal, y corregir los controles menores de 44 píxeles": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797329227064
+      }
+    ],
+    "1.4 Ligar Kestrel solo a la interfaz local (localhost/127.0.0.1) y activar la redirección a HTTPS": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897469
+      }
+    ],
+    "2.1 Implementar NifValidator para DNI, NIE y CIF, con clasificación del tipo de NIF": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897563
+      }
+    ],
+    "2.2 Implementar Money.TryParse y Money.Format con importes en céntimos y el límite de 1.000.000 €": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330897654
+      }
+    ],
+    "3.1 Definir las entidades EntityProfile, ApplicationUser, Donor, VerificationLink, Donation, Certificate, AuditEntry y DemoMessage, y el DbContext": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898101
+      }
+    ],
+    "3.3 Añadir los disparadores SQLite que impiden modificar y borrar Donaciones con Certificado emitido": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898400
+      }
+    ],
+    "4.1 Implementar el IPasswordHasher con scrypt (N=2^17, r=8, p=1), sal aleatoria por Cuenta y límite de hashes concurrentes": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898521
+      }
+    ],
+    "4.2 Configurar ASP.NET Core Identity con los roles Administrador y Donante, bloqueo de 5 intentos durante 15 minutos y política de contraseña de 12 a 128 caracteres": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898618
+      }
+    ],
+    "4.3 Configurar la cookie de sesión (HttpOnly, SameSite, Secure fuera de HTTP local), el cierre por 30 minutos de inactividad y la regeneración del identificador de sesión al iniciar sesión": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898730
+      }
+    ],
+    "4.4 Aplicar las cabeceras de seguridad, Cache-Control no-store en páginas privadas, el token antifalsificación y la codificación de salida": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898858
+      }
+    ],
+    "4.5 Configurar el limitador de peticiones por Dirección de origen para registro, reenvío de verificación e inicio de sesión": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330898960
+      }
+    ],
+    "4.6 Crear el Administrador inicial y el secreto de sesión desde variables de entorno en el primer arranque": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899059
+      }
+    ],
+    "4.7 Implementar el inicio y el cierre de sesión con mensaje de error genérico": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899176
+      }
+    ],
+    "4.8 Proteger las áreas /admin y /donante por rol, redirigir al acceso sin sesión y denegar con 403 al Donante en /admin": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899289
+      }
+    ],
+    "4.9 Checkpoint: la base de datos se crea y el inicio de sesión con roles funciona en local": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899388
+      }
+    ],
+    "5.1 Implementar IDonorRegistrationService: crear Cuenta de rol Donante y Donante en estado Pendiente para Individual y Jurídico, con validación de NIF, correspondencia con el tipo y control de duplicados con mensaje genérico": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899496
+      }
+    ],
+    "5.2 Crear el formulario de registro con la información básica del tratamiento, la Casilla de Aceptación desmarcada, y guardar la fecha de aceptación y la versión de la Política": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899587
+      }
+    ],
+    "5.3 Rechazar el registro cuando la Casilla de Aceptación no está marcada, mostrando el motivo en la página": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899688
+      }
+    ],
+    "5.4 Implementar IVerificationService: emitir un Enlace de verificación de un solo uso guardando solo el resumen del token, con caducidad de 24 horas e invalidación de los anteriores": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899815
+      }
+    ],
+    "5.5 Implementar la página de verificación: GET muestra la confirmación sin cambiar el estado, POST confirma e invalida, y los enlaces caducados, usados o inexistentes comparten mensaje": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330899936
+      }
+    ],
+    "5.6 Impedir que un Donante Pendiente declare Donaciones u obtenga Certificados y permitir solicitar un nuevo Enlace de verificación": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900036
+      }
+    ],
+    "5.7 Escribir la prueba basada en propiedades del ciclo de vida del Enlace de verificación (Property 4)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900138
+      }
+    ],
+    "5.8 Implementar el Buzón de demostración que recibe los mensajes en Modo demostración y no se expone fuera de él": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900239
+      }
+    ],
+    "5.9 Permitir al Donante modificar su domicilio fiscal e impedir que cambie su NIF, su tipo y su nombre o razón social": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900334
+      }
+    ],
+    "5.10 Registrar en el Registro de auditoría el alta de Donante y la verificación del correo, sin NIF completo ni tokens": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900439
+      }
+    ],
+    "5.11 Checkpoint: el registro, la verificación por el Buzón y el acceso del Donante funcionan": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900550
+      }
+    ],
+    "6.1 Implementar IEntityProfileService y la página /admin/ficha con validación de NIF, de campos obligatorios y del formato del correo": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900661
+      }
+    ],
+    "6.2 Crear la página de inicio pública con la denominación, la misión, el correo de contacto y la mención de la Ley 49/2002": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900768
+      }
+    ],
+    "6.3 Crear el layout común con los enlaces al Aviso Legal y a la Política de Privacidad en todas las páginas, marcados como borrador orientativo": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330900913
+      }
+    ],
+    "7.1 Implementar IDonationService con el estado inicial según el Modo demostración: Pendiente fuera de demo, Confirmada y Pago simulado en demo, y Confirmada cuando la registra el Administrador": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901110
+      }
+    ],
+    "7.2 Validar en la declaración el importe, la fecha no futura y la Forma de pago de la lista cerrada": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901218
+      }
+    ],
+    "7.3 Escribir la prueba basada en propiedades de la Forma de pago y la fecha (Property 3)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901314
+      }
+    ],
+    "7.4 Implementar la confirmación y el rechazo por el Administrador solo desde el estado Pendiente, registrando quién y cuándo y la acción en auditoría": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901452
+      }
+    ],
+    "7.5 Escribir la prueba basada en propiedades del ciclo de vida de la Donación (Property 5)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901572
+      }
+    ],
+    "7.6 Bloquear en el servicio la modificación de una Donación con Certificado emitido, traduciendo el error del disparador a un mensaje comprensible": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901737
+      }
+    ],
+    "7.7 Escribir la prueba basada en propiedades de inmutabilidad de la Donación (Property 10)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901830
+      }
+    ],
+    "7.8 Crear los listados de Donaciones ordenados por fecha descendente para el Donante y el Administrador": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330901925
+      }
+    ],
+    "8.1 Implementar CertificateBuilder con el NIF, el nombre y el domicilio del Donante y de la Entidad, el destino tomado de la Ficha, la fecha, el importe, las menciones de mecenazgo e irrevocabilidad y la leyenda de demostración": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902035
+      }
+    ],
+    "8.2 Escribir la prueba basada en propiedades de contenido del Certificado (Property 7)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902138
+      }
+    ],
+    "8.3 Implementar la elegibilidad del Certificado: solo Donación Confirmada de Donante Verificado y Entidad acogida a la Ley 49/2002, con el motivo cuando no procede": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902257
+      }
+    ],
+    "8.4 Escribir la prueba basada en propiedades de elegibilidad del Certificado (Property 6)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902356
+      }
+    ],
+    "8.5 Implementar la emisión con Número correlativo único dentro de una única transacción y la auditoría de la emisión": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902468
+      }
+    ],
+    "8.6 Escribir la prueba basada en propiedades de numeración de Certificados (Property 8)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902573
+      }
+    ],
+    "8.7 Implementar la reemisión idempotente que devuelve el Certificado ya emitido con su Número original": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902672
+      }
+    ],
+    "8.8 Escribir la prueba basada en propiedades de idempotencia de la emisión (Property 9)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902775
+      }
+    ],
+    "8.9 Crear la página imprimible del Certificado con hoja de estilos de impresión, para el Donante titular y el Administrador": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902886
+      }
+    ],
+    "8.10 Checkpoint: el flujo de donación y certificado pasa sus pruebas": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330902985
+      }
+    ],
+    "9.1 Implementar el aislamiento entre Donantes respondiendo como si el recurso no existiera al acceso a Donaciones, Certificados o datos de otro Donante": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903083
+      }
+    ],
+    "9.2 Escribir la prueba basada en propiedades de aislamiento entre Donantes (Property 11)": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903190
+      }
+    ],
+    "9.3 Crear la página de auditoría del Administrador y comprobar que el registro no guarda contraseñas, tokens ni NIF completos": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903296
+      }
+    ],
+    "10.1 Aplicar la estructura semántica: idioma de la página, una sola h1, encabezados sin saltos, regiones, enlace para saltar al contenido, etiquetas de formulario y textos alternativos de imágenes": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903397
+      }
+    ],
+    "10.2 Aplicar el foco visible, el contraste mínimo de 4,5:1 y la ampliación del texto al 200 % sin pérdida de contenido": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903497
+      }
+    ],
+    "10.3 Mostrar los errores de formulario como texto vinculado a su campo y los resultados de las acciones en una región anunciada sin mover el foco": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903602
+      }
+    ],
+    "10.4 Aplicar el diseño mobile-first sin desplazamiento horizontal desde 320 píxeles y áreas de pulsación de al menos 44 píxeles": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903706
+      }
+    ],
+    "10.5 Ejecutar el analizador de accesibilidad (axe) sobre las páginas públicas, de Donante y de administración, y corregir las incidencias": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903811
+      }
+    ],
+    "10.6 Comprobar con Playwright una ventana de 320 píxeles sin desplazamiento horizontal y los controles menores de 44 píxeles": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330903915
+      }
+    ],
+    "11.1 Implementar el comando seed-demo que crea un Administrador, Donantes Verificados y Donaciones Confirmadas con NIF válidos y contraseñas aleatorias mostradas una sola vez": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330904018
+      }
+    ],
+    "11.2 Documentar y dejar operativo el comando de arranque que sirve la aplicación en localhost sin servicios externos": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330904123
+      }
+    ],
+    "11.3 Escribir las pruebas de integración del flujo completo: registro, verificación, declaración, confirmación y certificado imprimible": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330904223
+      }
+    ],
+    "11.4 Escribir las pruebas de integración de seguridad: acceso por rol, aislamiento entre Donantes, bloqueo tras 5 intentos, límites por IP, cabeceras y token antifalsificación": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330904325
+      }
+    ],
+    "11.5 Checkpoint: el núcleo obligatorio funciona en local con datos de demostración": [
+      {
+        "executionId": "9d684708-637d-44a4-abd8-ff40d5899520",
+        "chatSessionId": "sess_73a67b7c-4b33-4c22-9cf6-c8a4cf4f8be9",
+        "timestamp": 1797330904426
+      }
+    ]
+  }
+}

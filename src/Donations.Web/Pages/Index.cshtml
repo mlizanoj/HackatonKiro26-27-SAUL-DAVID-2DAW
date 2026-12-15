@@ -1,0 +1,60 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<section class="hero" aria-labelledby="titulo-inicio">
+    @if (Model.Profile is null)
+    {
+        <h1 id="titulo-inicio">Donaciones con certificado fiscal</h1>
+        <p class="lead">La entidad todavía no ha completado su ficha.</p>
+    }
+    else
+    {
+        <p class="eyebrow">Entidad sin ánimo de lucro</p>
+        <h1 id="titulo-inicio">@Model.Profile.Name</h1>
+        <p class="lead">@Model.Profile.Mission</p>
+        @if (Model.Profile.Ley49Acogida)
+        {
+            <p class="badge">Acogida a la Ley 49/2002: las donaciones desgravan en el IRPF</p>
+        }
+    }
+</section>
+
+@if (Model.Profile is not null)
+{
+    <section class="card" aria-labelledby="titulo-datos">
+        <h2 id="titulo-datos">Datos de la entidad</h2>
+        <dl class="facts">
+            <dt>NIF</dt>
+            <dd>@Model.Profile.Nif</dd>
+            <dt>Correo de contacto</dt>
+            <dd><a href="mailto:@Model.Profile.ContactEmail">@Model.Profile.ContactEmail</a></dd>
+            <dt>Régimen fiscal</dt>
+            <dd>
+                @(Model.Profile.Ley49Acogida
+                    ? "Entidad acogida al régimen fiscal de la Ley 49/2002: las donaciones dan derecho a deducción en el IRPF."
+                    : "Entidad no acogida al régimen fiscal de la Ley 49/2002.")
+            </dd>
+        </dl>
+    </section>
+}
+
+<section aria-labelledby="titulo-pasos">
+    <h2 id="titulo-pasos">Cómo funciona</h2>
+    <ol class="steps">
+        <li class="step">
+            <h3>Registro del donante</h3>
+            <p>La entidad registra a la persona o empresa donante con su NIF y domicilio fiscal.</p>
+        </li>
+        <li class="step">
+            <h3>Registro de la donación</h3>
+            <p>Se anotan la fecha, el importe y la forma de pago de cada donación en dinero.</p>
+        </li>
+        <li class="step">
+            <h3>Certificado fiscal</h3>
+            <p>Se emite un certificado numerado, listo para imprimir y deducir en el IRPF.</p>
+        </li>
+    </ol>
+</section>

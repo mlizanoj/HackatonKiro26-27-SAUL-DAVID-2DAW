@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewData["Title"] – Donaciones con certificado fiscal</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true">
+</head>
+<body>
+    @{
+        var path = Context.Request.Path;
+        string? CurrentFor(string section) => path.StartsWithSegments(section) ? "page" : null;
+    }
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="/">
+                <svg class="brand-mark" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false">
+                    <path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C1 8.6 3 5 6.6 5c2.1 0 3.6 1.2 4.4 2.5h2C13.8 6.2 15.3 5 17.4 5 21 5 23 8.6 21.6 11.8 19.5 16.4 12 21 12 21z" />
+                </svg>
+                <span>Donaciones con certificado fiscal</span>
+            </a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="/" aria-current="@(path == "/" ? "page" : null)">Inicio</a></li>
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <li><a href="/admin/ficha" aria-current="@CurrentFor("/admin/ficha")">Ficha de la entidad</a></li>
+                        <li><a href="/admin/donantes" aria-current="@CurrentFor("/admin/donantes")">Donantes</a></li>
+                        <li><a href="/admin/donaciones" aria-current="@CurrentFor("/admin/donaciones")">Donaciones</a></li>
+                        <li>
+                            <form method="post" asp-page="/Cuenta/Salir">
+                                <button type="submit" class="nav-button">Cerrar sesión</button>
+                            </form>
+                        </li>
+                    }
+                    else
+                    {
+                        <li><a href="/cuenta/acceder" aria-current="@CurrentFor("/cuenta/acceder")">Acceder</a></li>
+                    }
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Prototipo para la gestión de donaciones según la Ley 49/2002.</p>
+            <ul class="nav-list">
+                <li><a href="/aviso-legal">Aviso legal</a></li>
+                <li><a href="/politica-privacidad">Política de privacidad</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

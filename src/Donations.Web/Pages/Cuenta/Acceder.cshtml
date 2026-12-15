@@ -1,0 +1,41 @@
+@page "/cuenta/acceder"
+@using Donations.Web.Security
+@model AccederModel
+@{
+    ViewData["Title"] = "Acceder";
+}
+
+<h1>Acceder al área de administración</h1>
+
+@if (!Model.IsConfigured)
+{
+    <p class="notice" role="alert">
+        No hay credenciales de administración. Defina las variables de entorno
+        <code>DONATIONS_ADMIN_USER</code> y <code>DONATIONS_ADMIN_PASSWORD</code> y reinicie la aplicación.
+    </p>
+}
+else if (Model.IsGenerated)
+{
+    <p class="notice">
+        Modo demostración: el usuario es <code>@AdminCredentials.DefaultDemoUser</code> y la contraseña se ha mostrado
+        en la consola donde arrancó la aplicación.
+    </p>
+}
+
+<form method="post" class="form" novalidate>
+    <div asp-validation-summary="All" class="error-summary" role="alert"></div>
+    <input type="hidden" asp-for="ReturnUrl">
+
+    <div class="field">
+        <label asp-for="Input.UserName">Usuario</label>
+        <input asp-for="Input.UserName" autocomplete="username" aria-describedby="usuario-error">
+        <span asp-validation-for="Input.UserName" id="usuario-error" class="field-error"></span>
+    </div>
+
+    <div class="field">
+        <label asp-for="Input.Password">Contraseña</label>
+        <input asp-for="Input.Password" type="password" autocomplete="current-password">
+    </div>
+
+    <button type="submit">Acceder</button>
+</form>

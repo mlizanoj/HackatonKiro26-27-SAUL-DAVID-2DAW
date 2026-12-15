@@ -1,0 +1,49 @@
+# Compilación de .NET
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Resultados de pruebas y cobertura
+TestResults/
+coverage/
+coveragereport/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+
+# Pruebas de navegador con Playwright y axe (tests/e2e)
+node_modules/
+test-results/
+playwright-report/
+# Estado de sesión que guarda Playwright: contiene cookies
+**/playwright/.auth/
+
+# Bases de datos SQLite: la base local de data/ no se versiona
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Configuración local y secretos
+appsettings.Local.json
+appsettings.*.Local.json
+.env
+.env.*
+secrets.json
+*.pfx
+*.p12
+*.key
+
+# Sistema operativo (Thumbs.db ya queda excluido por *.db)
+.DS_Store
+Desktop.ini
+
+# Carpeta local del SDK usada al compilar en el entorno aislado
+.dotnet-home/
