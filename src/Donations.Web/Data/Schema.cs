@@ -44,6 +44,14 @@ internal static class Schema
           IssuedAtUtc TEXT NOT NULL
         );
 
+        CREATE TABLE IF NOT EXISTS AuditEntries (
+          Id INTEGER PRIMARY KEY,
+          OccurredAtUtc TEXT NOT NULL,
+          UserName TEXT NOT NULL,
+          Action TEXT NOT NULL,
+          RecordId INTEGER NULL
+        );
+
         CREATE TRIGGER IF NOT EXISTS DonationLockedByCertificateUpdate
         BEFORE UPDATE ON Donations
         WHEN EXISTS (SELECT 1 FROM Certificates c WHERE c.DonationId = OLD.Id)

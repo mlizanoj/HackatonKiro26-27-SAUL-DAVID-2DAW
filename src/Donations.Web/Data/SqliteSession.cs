@@ -38,8 +38,12 @@ public sealed class SqliteSession : IDisposable
         }
     }
 
-    public void Execute(string sql, params object?[] parameters) =>
+    /// <summary>Ejecuta la sentencia y devuelve el número de filas afectadas.</summary>
+    public int Execute(string sql, params object?[] parameters)
+    {
         Run(sql, parameters, _ => { });
+        return SqliteNative.sqlite3_changes(_db);
+    }
 
     public long Insert(string sql, params object?[] parameters)
     {

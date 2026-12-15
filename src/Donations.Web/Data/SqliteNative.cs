@@ -62,5 +62,8 @@ internal static class SqliteNative
     public static extern long sqlite3_last_insert_rowid(IntPtr db);
 
     [DllImport(Library, CallingConvention = CallingConvention.StdCall)]
+    public static extern int sqlite3_changes(IntPtr db);
+
+    [DllImport(Library, CallingConvention = CallingConvention.StdCall)]
     public static extern IntPtr sqlite3_errmsg16(IntPtr db);
 }
