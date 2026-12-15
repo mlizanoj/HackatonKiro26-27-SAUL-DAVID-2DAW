@@ -33,7 +33,7 @@ else
                 @foreach (var donor in Model.Donors)
                 {
                     <tr>
-                        <th scope="row" data-label="Nombre">@donor.FullName</th>
+                        <th scope="row" data-label="Nombre"><a href="/admin/donantes/@donor.Id">@donor.FullName</a></th>
                         <td data-label="Tipo">@(donor.Type == DonorType.Individual ? "Persona física" : "Persona jurídica")</td>
                         <td data-label="NIF">@NifMasking.Mask(donor.Nif)</td>
                         <td data-label="Domicilio">@donor.FiscalAddress</td>

@@ -18,6 +18,10 @@ builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddSingleton(new Database(databasePath));
 var adminCredentials = AdminCredentials.FromConfiguration(builder.Configuration);
 builder.Services.AddSingleton(adminCredentials);
+builder.Services.AddSingleton<DemoMode>();
+builder.Services.AddSingleton<LoginLockout>();
+builder.Services.AddHttpContextAccessor();
+builder.Services.AddScoped<AuditService>();
 builder.Services.AddScoped<EntityProfileService>();
 builder.Services.AddScoped<DonorService>();
 builder.Services.AddScoped<DonationService>();
@@ -61,7 +65,7 @@ var app = builder.Build();
 app.Services.GetRequiredService<Database>().Initialize();
 Console.OutputEncoding = Encoding.UTF8;
 adminCredentials.PrintGeneratedCredentials(Console.Out);
-if (app.Configuration.GetValue<bool>("Demo:Seed"))
+if (app.Services.GetRequiredService<DemoMode>().IsEnabled)
 {
     using var scope = app.Services.CreateScope();
     scope.ServiceProvider.GetRequiredService<DemoSeeder>().SeedIfEmpty();

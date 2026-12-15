@@ -25,9 +25,11 @@
                     <li><a href="/" aria-current="@(path == "/" ? "page" : null)">Inicio</a></li>
                     @if (User.Identity?.IsAuthenticated == true)
                     {
+                        <li><a href="/admin" aria-current="@(path == "/admin" ? "page" : null)">Panel</a></li>
                         <li><a href="/admin/ficha" aria-current="@CurrentFor("/admin/ficha")">Ficha de la entidad</a></li>
                         <li><a href="/admin/donantes" aria-current="@CurrentFor("/admin/donantes")">Donantes</a></li>
                         <li><a href="/admin/donaciones" aria-current="@CurrentFor("/admin/donaciones")">Donaciones</a></li>
+                        <li><a href="/admin/auditoria" aria-current="@CurrentFor("/admin/auditoria")">Auditoría</a></li>
                         <li>
                             <form method="post" asp-page="/Cuenta/Salir">
                                 <button type="submit" class="nav-button">Cerrar sesión</button>

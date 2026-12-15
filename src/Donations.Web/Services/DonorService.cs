@@ -5,7 +5,7 @@ using Donations.Web.Domain;
 namespace Donations.Web.Services;
 
 /// <summary>Alta y consulta de Donantes (Req 2.1 a 2.5, 7.3 a 7.5).</summary>
-public sealed class DonorService(Database database, TimeProvider timeProvider)
+public sealed class DonorService(Database database, TimeProvider timeProvider, AuditService audit)
 {
     public const string PolicyVersion = "2025-borrador-1";
 
@@ -15,6 +15,12 @@ public sealed class DonorService(Database database, TimeProvider timeProvider)
     {
         using var session = database.Open();
         return session.Query($"{SelectDonor} ORDER BY Name, LastNames", Map);
+    }
+
+    public Donor? Get(int donorId)
+    {
+        using var session = database.Open();
+        return session.QuerySingleOrDefault($"{SelectDonor} WHERE Id = ?1", Map, donorId);
     }
 
     public Result<Donor> Create(DonorInput input)
@@ -40,6 +46,7 @@ public sealed class DonorService(Database database, TimeProvider timeProvider)
                 """,
                 type.ToString(), input.Name!.Trim(), lastNames, nif, input.FiscalAddress!.Trim(), acceptedAt, PolicyVersion);
 
+            audit.Record(AuditActions.DonorRegistered, checked((int)id));
             return Result<Donor>.Ok(new Donor(checked((int)id), type, input.Name.Trim(), lastNames, nif, input.FiscalAddress.Trim()));
         }
         catch (SqliteException ex) when (ex.IsConstraintViolation)

@@ -5,7 +5,7 @@ using Donations.Web.Domain;
 namespace Donations.Web.Services;
 
 /// <summary>Ficha de la Entidad (Req 1.1 a 1.4).</summary>
-public sealed class EntityProfileService(Database database)
+public sealed class EntityProfileService(Database database, AuditService audit)
 {
     public EntityProfile? Get()
     {
@@ -50,6 +50,7 @@ public sealed class EntityProfileService(Database database)
             """,
             profile.Name, profile.Nif, profile.Address, profile.Mission, profile.ContactEmail, profile.Purpose, profile.Ley49Acogida);
 
+        audit.Record(AuditActions.ProfileSaved, 1);
         return Result<EntityProfile>.Ok(profile);
     }
 

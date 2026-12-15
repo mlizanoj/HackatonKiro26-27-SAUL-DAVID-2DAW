@@ -1,0 +1,77 @@
+@page "/admin"
+@model PanelModel
+@{
+    ViewData["Title"] = "Panel";
+    var summary = Model.Summary;
+    var maxMonth = summary.Months.Count == 0 ? 1 : summary.Months.Max(m => m.TotalCents);
+}
+
+<h1>Panel de impacto</h1>
+
+<ul class="stats" aria-label="Cifras principales">
+    <li class="stat">
+        <span class="stat-value">@Money.Format(summary.TotalCents) €</span>
+        <span class="stat-label">recaudados en total</span>
+    </li>
+    <li class="stat">
+        <span class="stat-value">@summary.DonationCount</span>
+        <span class="stat-label">donaciones registradas</span>
+    </li>
+    <li class="stat">
+        <span class="stat-value">@summary.DonorCount</span>
+        <span class="stat-label">donantes</span>
+    </li>
+    <li class="stat">
+        <span class="stat-value">@summary.CertificateCount</span>
+        <span class="stat-label">certificados emitidos</span>
+    </li>
+</ul>
+
+<section aria-labelledby="titulo-meses">
+    <h2 id="titulo-meses">Recaudación por mes</h2>
+    @if (summary.Months.Count == 0)
+    {
+        <p>Todavía no hay donaciones registradas.</p>
+    }
+    else
+    {
+        <div class="table-wrapper">
+            <table>
+                <caption>Últimos @summary.Months.Count meses con donaciones, del más reciente al más antiguo</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Mes</th>
+                        <th scope="col">Donaciones</th>
+                        <th scope="col">Total</th>
+                        <th scope="col">Proporción respecto al mejor mes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var month in summary.Months)
+                    {
+                        var label = PanelModel.MonthLabel(month);
+                        <tr>
+                            <th scope="row" data-label="Mes">@label</th>
+                            <td data-label="Donaciones">@month.DonationCount</td>
+                            <td data-label="Total" class="amount">@Money.Format(month.TotalCents) €</td>
+                            <td data-label="Proporción">
+                                <progress class="bar" max="@maxMonth" value="@month.TotalCents" aria-label="Total de @label">
+                                    @Money.Format(month.TotalCents) €
+                                </progress>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</section>
+
+<section aria-labelledby="titulo-acciones">
+    <h2 id="titulo-acciones">Acciones rápidas</h2>
+    <ul class="actions">
+        <li><a class="button" href="/admin/donantes/nuevo">Registrar donante</a></li>
+        <li><a class="button" href="/admin/donaciones/nueva">Registrar donación</a></li>
+        <li><a class="button button-secondary" href="/admin/auditoria">Ver auditoría</a></li>
+    </ul>
+</section>

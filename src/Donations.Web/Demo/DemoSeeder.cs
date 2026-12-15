@@ -34,10 +34,12 @@ public sealed class DemoSeeder(EntityProfileService profiles, DonorService donor
         var martin = AddDonor(DonorType.Individual, "Martín", "Ficticio Demo", "X1234567L");
         var company = AddDonor(DonorType.Juridico, "Comercial Inventada Demo S.L.", null, "B76543214");
 
+        AddDonation(lucia, "120,00", today.AddYears(-1), PaymentMethod.Transferencia);
         AddDonation(lucia, "50,00", today.AddDays(-40), PaymentMethod.Bizum);
         AddDonation(lucia, "25,00", today.AddDays(-10), PaymentMethod.Domiciliacion);
         AddDonation(martin, "150,00", today.AddDays(-5), PaymentMethod.Transferencia);
         AddDonation(company, "1.200,00", today.AddDays(-2), PaymentMethod.Transferencia);
+        AddDonation(martin, "30,00", today.AddMonths(-3), PaymentMethod.Efectivo);
     }
 
     private int AddDonor(DonorType type, string name, string? lastNames, string nif) =>

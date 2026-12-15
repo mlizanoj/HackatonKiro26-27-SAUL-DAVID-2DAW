@@ -1,0 +1,40 @@
+@page "/admin/auditoria"
+@model AuditoriaModel
+@{
+    ViewData["Title"] = "Auditoría";
+}
+
+<h1>Registro de auditoría</h1>
+<p>Acciones sensibles realizadas en el sistema. No se guardan NIF, contraseñas ni otros datos personales.</p>
+
+@if (Model.Entries.Count == 0)
+{
+    <p>Todavía no hay acciones registradas.</p>
+}
+else
+{
+    <div class="table-wrapper">
+        <table>
+            <caption>Últimas @Model.Entries.Count acciones, de la más reciente a la más antigua</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Fecha y hora</th>
+                    <th scope="col">Usuario</th>
+                    <th scope="col">Acción</th>
+                    <th scope="col">Registro</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var entry in Model.Entries)
+                {
+                    <tr>
+                        <td data-label="Fecha y hora">@entry.OccurredAtUtc.ToLocalTime().ToString("dd/MM/yyyy HH:mm:ss")</td>
+                        <td data-label="Usuario">@entry.UserName</td>
+                        <th scope="row" data-label="Acción">@entry.Action</th>
+                        <td data-label="Registro">@(entry.RecordId?.ToString() ?? "—")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
