@@ -6,113 +6,19 @@
   <img src="images/apser-logo.png" alt="Logotipo de Apser" height="60">
 </p>
 
-# Hackathon Kiro AWS × Campus Digital FP
+# Donaciones con certificado fiscal
 
-*Briefing interno*
+Prototipo web para que una ONG registre las donaciones en dinero que recibe y emita certificados válidos para que cada persona donante se deduzca su aportación en el IRPF (artículo 24 de la Ley 49/2002).
 
+Proyecto del Hackathon Kiro AWS × Campus Digital FP. El enunciado completo del reto está en [docs/briefing.md](docs/briefing.md).
 
-## 1. El reto
+## A quién ayuda
 
-### Reto: Donaciones económicas con certificado fiscal
+Las entidades sociales pequeñas suelen preparar a mano, con hojas de cálculo y procesadores de texto, los certificados que sus donantes necesitan para la declaración de la renta. Este prototipo reúne en una sola herramienta la ficha fiscal de la entidad, los donantes y sus donaciones, y genera el certificado individual o anual listo para imprimir, con las menciones que exige la ley y numeración correlativa.
 
-Las ONG y entidades sociales hacen una labor enorme con recursos muy ajustados, y gran parte de su tiempo se va en tareas que la tecnología puede simplificar, como gestionar donaciones y sus certificados fiscales. En este hackathon, cada participante o pareja construye con Kiro un prototipo web funcional, siguiendo un método profesional que parte de las especificaciones.
+## Arranque
 
-Objetivo: aplicación para que una ONG registre las donaciones en dinero que recibe y emita certificados válidos para que las personas donantes se deduzcan la donación en el IRPF.
-
-### 2.1. Niveles del reto
-
-| **Nivel** | **Qué significa** |
-|---|---|
-| **Núcleo obligatorio** | Lo que debe funcionar sí o sí. Está pensado para completarse en el tiempo de desarrollo. |
-| **Mejoras** | Funcionalidades que suman puntos una vez que el núcleo funciona. |
-| **Desafío** | Para quien vaya más rápido y quiera llegar más lejos. |
-
-*Completa primero el núcleo obligatorio: las mejoras y el desafío solo puntúan si el núcleo funciona.*
-
-### 2.2. Funcionalidades
-
-#### Núcleo obligatorio
-
-- Ficha de la entidad: denominación, NIF y acogida al régimen fiscal de la Ley 49/2002.
-- Alta de donantes: nombre y apellidos o razón social, NIF y domicilio fiscal.
-- Registro de donaciones en dinero: fecha, importe y forma de pago.
-- Certificado individual de una donación en versión imprimible, con el contenido del artículo 24 de la Ley 49/2002:
-  - NIF y datos de identificación de la persona donante y de la entidad.
-  - Mención de que la entidad está incluida entre las beneficiarias del mecenazgo.
-  - Fecha e importe de la donación.
-  - Carácter irrevocable de la donación.
-
-#### Mejoras
-
-- Certificado anual que agrupe las donaciones de un ejercicio.
-- Exportación a PDF.
-- Donaciones periódicas e histórico por donante.
-
-#### Desafío
-
-- Simulador de la deducción en el IRPF según la normativa vigente, que detecte a los donantes recurrentes.
-- Exportación de los datos para el modelo 182, la declaración informativa de donativos.
-
-### 2.3. Diseño accesible y responsive
-
-Ambos requisitos son obligatorios en su nivel mínimo. Los extras suman puntos.
-
-| **Requisito** | **Mínimo obligatorio** | **Extras** |
-|---|---|---|
-| **Accesibilidad (WCAG 2.1 AA)** | Uso completo con el teclado y foco visible, contraste de 4,5:1, etiquetas en los formularios, texto alternativo en las imágenes, encabezados correctos e idioma de la página. | Comprobación con lector de pantalla, ampliación al 200 %, lectura en voz alta con la voz del navegador, alto contraste, lectura fácil y reducción del movimiento. |
-| **Diseño responsive** | Se ve correctamente en un móvil (desde 320 px) y en el escritorio, sin desplazamiento horizontal, con botones cómodos de pulsar. | Vista para tableta, y tablas y gráficos adaptados a pantallas pequeñas. |
-
-*Consejo: fija los criterios mínimos de accesibilidad en una regla de proyecto (steering) de Kiro desde el principio. Así se cumplen solos en cada pantalla que generes.*
-
-### 2.4. Entregables a subir a Github
-
-1. Prototipo funcionando en local y demo en vivo, en el ordenador y en vista móvil.
-2. Carpeta de especificaciones de Kiro.
-3. Ficheros md de skills y steerings de Kiro.
-4. Scripts de procesamiento y creación del prototipo siguiendo buenas prácticas de limpieza, modularidad y seguridad (evitar contraseñas, secrets, api keys, etc.)
-   - (Opcional) Usar Github Pages o herramientas como Streamlit Cloud para publicar el prototipo creado
-5. Datos sintéticos utilizados en la demo (ficticios: sin datos personales ni NIF reales).
-6. Fichero README con las instrucciones para arrancar la aplicación y la lista de comprobación de accesibilidad y de diseño responsive.
-7. Pitch de 3 minutos: a quién ayuda, qué problema resuelve, cómo se ha construido y qué impacto tiene.
-
-### 2.5. Reglas comunes
-
-- **Desarrollo spec driven:** el proyecto se construye a partir de especificaciones (requisitos, diseño y lista de tareas) y se entrega la carpeta de especificaciones. Se valora usar reglas de proyecto (steering) para fijar convenciones, idioma y criterios de accesibilidad, y automatizaciones (hooks) para generar tests o documentación. Se permiten frameworks y librerías de código abierto.
-- **Protección de datos (RGPD, LOPDGDD y LSSI):** aviso legal y política de privacidad enlazados en todas las páginas, información básica y casilla de consentimiento sin marcar en los formularios, y solo los datos necesarios. Los textos legales pueden partir de un borrador de Kiro, indicando que son orientativos. Extras: registro de la versión aceptada, consulta/exportación/borrado de datos propios, datos ocultos parcialmente en listados y contraseñas cifradas.
-- **Datos sintéticos:** todos los datos de la demo deben ser ficticios. No se pueden usar datos personales reales ni NIF reales.
-- **Parejas:** en caso de participar por parejas, ambos miembros deben poder explicar cómo se ha construido la solución con Kiro.
-
-## 3. Agenda del día (15-dic · 8:30–13:30)
-
-| **Hora** | **Dur.** | **Bloque** | **Descripción** |
-|---|---|---|---|
-| **08:30–08:45** | 15 min | **Apertura** | Bienvenida institucional (Campus Digital FP + AWS + Apser). |
-| **08:45–09:00** | 15 min | **Briefing del reto** | Detalle del problema, criterios de evaluación y entregables. Recordatorio rápido de Kiro (kick-off realizado el día anterior) |
-| **09:00–12:00** | 3 h | **Desarrollo del hackathon** | Ideación, arquitectura, desarrollo de la solución, testing final, preparación de la demo |
-| **12:00–12:10** | 10 min | **Entrega soluciones** | Entrega de soluciones a Github |
-| **12:10–12:30** | 20 min | **Filtrado AWS** | Filtrado de las soluciones entregadas para seleccionar las finalistas / Sesión Apser. |
-| **12:30–12:55** | 25 min | **Presentaciones** | Soluciones finalistas presentan (2–3 min/solución: pitch) |
-| **12:55–13:10** | 15 min | **Deliberación** | El jurado evalúa las soluciones finalistas. |
-| **13:10–13:30** | 20 min | **Premios y cierre** | **Anuncio de ganadores y entrega de premios por Luis Mariano Mallada Bolea (DG de Planificación, Centros y FP). Foto de grupo** |
-
-## 4. Criterios de evaluación
-
-La evaluación ponderada se aplica a cada participante o pareja finalista sobre los entregables del punto 2.4.
-
-| **Criterio** | **Peso** | **Qué se valora** |
-|---|---|---|
-| **Uso de IDE y especificaciones** | 20 % | Calidad de los requisitos y del diseño, trazabilidad entre especificación y código, uso de steering, hooks y del chat de IA en todo el proceso (ver punto 2.5). |
-| **Funcionalidad** | 25 % | Que funcionen las funcionalidades del reto (incluida la validez del certificado), la robustez y la calidad del código. |
-| **Accesibilidad y diseño responsive** | 20 % | Cumplimiento de los requisitos del punto 2.3 y extras incorporados. |
-| **Protección de datos** | 10 % | Cumplimiento del requisito de protección de datos del punto 2.5 y extras incorporados. |
-| **Impacto social** | 10 % | Utilidad real para una entidad social y foco en las personas. |
-| **Presentación** | 15 % | Claridad del pitch, demo con datos realistas y respuestas al jurado. |
-
-*Regla del núcleo obligatorio: la funcionalidad se valora sobre el núcleo obligatorio (hasta el 80 % de su peso). Las mejoras y el desafío completan el 20 % restante. Si el núcleo no funciona, las mejoras no puntúan.*
-
-## Arranque del prototipo (MVP)
-
-Requisitos: SDK de .NET 9 o superior en Windows 10/11 (usa el SQLite incluido en Windows, sin paquetes externos).
+Requisitos: Windows 10 u 11 y el SDK de .NET 9 o superior. No hace falta instalar ningún paquete: la aplicación usa el SQLite que incluye Windows (`winsqlite3.dll`).
 
 ```powershell
 $env:DONATIONS_ADMIN_USER = "admin"
@@ -120,6 +26,122 @@ $env:DONATIONS_ADMIN_PASSWORD = "elija-una-clave-larga"
 dotnet run --project src/Donations.Web
 ```
 
-Abra http://localhost:5080 y entre en **Acceder** con esas credenciales. Si no define las variables, en modo demostración el usuario es `admin` y la aplicación genera una contraseña aleatoria que muestra una sola vez en la consola al arrancar. La primera vez se cargan datos ficticios de demostraci�n (`Demo:Seed` en `appsettings.json`). La base de datos se guarda en `data/donations.db` y no se versiona.
+1. Espere al mensaje `Now listening on: http://localhost:5080` y deje la ventana abierta.
+2. Abra http://localhost:5080 y pulse **Acceder**.
+3. Si no definió las variables de entorno, el usuario es `admin` y la contraseña aleatoria se muestra una sola vez en la consola al arrancar.
 
-Flujo de la demo: Ficha de la entidad ? Donantes ? Donaciones ? Emitir certificado ? Imprimir.
+La primera vez se cargan datos ficticios de demostración. Se controla con `Demo:Seed` en `src/Donations.Web/appsettings.json`. La base de datos se crea en `data/donations.db` y no se versiona; bórrela para empezar de cero.
+
+### Recorrido de la demo
+
+1. **Panel**: totales recaudados, donaciones, donantes, certificados y recaudación por mes.
+2. **Ficha de la entidad**: denominación, NIF, domicilio, misión, correo, destino de las donaciones y acogida a la Ley 49/2002.
+3. **Donantes → Registrar donante**: persona física (DNI o NIE) o jurídica (CIF), con información básica de privacidad y casilla de aceptación sin marcar.
+4. **Donaciones → Registrar donación**: fecha, importe y forma de pago.
+5. **Emitir certificado**: certificado individual numerado. **Imprimir certificado** abre el diálogo de impresión.
+6. **Donante → Ejercicio**: certificado anual con todas las donaciones del año y el total.
+7. **Auditoría**: acciones sensibles con fecha, usuario y registro afectado.
+
+Para la vista móvil, abra las herramientas de desarrollo del navegador y elija un ancho de 320 px.
+
+## Funcionalidades
+
+| Nivel | Funcionalidad | Estado |
+|---|---|---|
+| Núcleo | Ficha de la entidad con validación de NIF, campos obligatorios y correo | Hecho |
+| Núcleo | Alta de donantes con validación de DNI, NIE y CIF, correspondencia con el tipo y control de duplicados | Hecho |
+| Núcleo | Registro de donaciones: importe hasta 1.000.000 €, fecha no futura, forma de pago de lista cerrada | Hecho |
+| Núcleo | Certificado individual imprimible con el contenido del artículo 24 de la Ley 49/2002 | Hecho |
+| Núcleo | Numeración correlativa, reemisión con el mismo número y bloqueo si la entidad no está acogida | Hecho |
+| Núcleo | Donación con certificado inmodificable (disparadores SQLite) | Hecho |
+| Mejora | Certificado anual por donante y ejercicio | Hecho |
+| Mejora | Histórico de donaciones y certificados por donante | Hecho |
+| Mejora | Panel de impacto con recaudación por mes | Hecho |
+| Mejora | Exportación a PDF | Pendiente: se imprime a PDF desde el navegador |
+| Mejora | Donaciones periódicas | Pendiente |
+| Desafío | Simulador IRPF y Modelo 182 | Pendiente |
+
+## Arquitectura
+
+```
+src/Donations.Web/
+  Domain/     NifValidator, Money, NifMasking, CertificateTexts y tipos de dominio (funciones puras)
+  Services/   EntityProfileService, DonorService, DonationService, CertificateService, AuditService
+  Data/       Enlace con winsqlite3, sesión con parámetros enlazados, esquema con CHECK, UNIQUE y disparadores
+  Security/   Credenciales, bloqueo de cuenta, límite de intentos y cabeceras de seguridad
+  Demo/       Modo demostración y carga de datos ficticios
+  Pages/      Razor Pages: solo presentación, sin reglas de negocio
+  wwwroot/    Hoja de estilos única y un script externo para imprimir
+```
+
+- Las páginas solo llaman a servicios. Los servicios devuelven `Result<T>` con errores unidos a cada campo, que la página muestra junto al campo.
+- Los importes se guardan en céntimos (`long`), nunca en coma flotante.
+- Las reglas críticas se repiten en la base de datos: `UNIQUE` en el NIF y en el número de certificado, `CHECK` en importes y formas de pago, y disparadores que impiden modificar o borrar una donación certificada.
+- El número de certificado se asigna dentro de una transacción `BEGIN IMMEDIATE`, así que dos emisiones simultáneas no pueden repetir número.
+
+## Seguridad
+
+- Área `/admin` protegida: sin sesión redirige al inicio de sesión.
+- Credenciales del administrador desde variables de entorno o generadas al azar; nunca en el código ni en ficheros versionados. Comparación en tiempo constante.
+- Bloqueo de la cuenta durante 15 minutos tras 5 intentos fallidos, y máximo de 10 envíos del formulario de acceso por minuto y dirección IP, con aviso de cuándo reintentar.
+- Mismo mensaje para usuario o contraseña incorrectos.
+- Cookie de sesión `HttpOnly` y `SameSite=Strict`, con cierre tras 30 minutos de inactividad.
+- Token antifalsificación en todos los formularios.
+- Cabeceras en todas las respuestas: `Content-Security-Policy` sin excepciones (no hay scripts ni estilos en línea), `X-Content-Type-Options`, `X-Frame-Options` y `Referrer-Policy`. `Cache-Control: no-store` en el área privada.
+- Consultas SQL siempre con parámetros enlazados. Salida HTML codificada por Razor.
+- Servidor ligado solo a `localhost`.
+
+## Protección de datos
+
+- [x] Enlaces al aviso legal y a la política de privacidad en el pie de todas las páginas.
+- [x] Textos legales marcados como borrador orientativo.
+- [x] Información básica del tratamiento (responsable, finalidad, base jurídica y derechos) en el formulario de alta.
+- [x] Casilla de aceptación sin marcar; sin ella el alta se rechaza con el motivo.
+- [x] Se guardan la fecha y hora de aceptación y la versión de la política aceptada.
+- [x] Solo se piden los datos necesarios: nombre o razón social, NIF y domicilio fiscal.
+- [x] NIF parcialmente oculto en los listados (solo los cuatro últimos caracteres).
+- [x] El registro de auditoría no guarda NIF, contraseñas ni datos personales.
+- [x] Datos de demostración 100 % ficticios.
+
+## Lista de comprobación de accesibilidad (WCAG 2.1 AA)
+
+- [x] `lang="es"` y título único en cada página.
+- [x] Enlace «Saltar al contenido» como primer elemento enfocable.
+- [x] Regiones `header`, `nav`, `main` y `footer`; una sola `h1` por página y encabezados sin saltos.
+- [x] Todo se usa con teclado; foco visible de 3 px (naranja sobre fondo claro, amarillo sobre fondo oscuro).
+- [x] Contraste mínimo de 4,5:1; los pares de color están calculados en la cabecera de `site.css`.
+- [x] Cada campo tiene etiqueta visible; los obligatorios lo indican con texto.
+- [x] Errores en un resumen con `role="alert"` y junto a cada campo, vinculados con `aria-describedby`.
+- [x] Mensajes de resultado en una región `role="status"`, anunciada sin mover el foco.
+- [x] Sección actual del menú marcada con `aria-current="page"`.
+- [x] Tablas con `caption` y encabezados `th` con `scope`.
+- [x] Logotipo decorativo con `aria-hidden`; imágenes informativas con texto alternativo.
+- [x] Texto en `rem`, ampliable al 200 % sin pérdida de contenido.
+- [x] Animaciones desactivadas con `prefers-reduced-motion` y ningún movimiento continuo.
+
+## Lista de comprobación de diseño responsive
+
+- [x] Diseño mobile-first sin anchos fijos; sin desplazamiento horizontal desde 320 px.
+- [x] Controles interactivos de al menos 44 × 44 px.
+- [x] Por debajo de 768 px cada fila de las tablas se muestra como un bloque con sus datos etiquetados.
+- [x] Vista de tableta y escritorio a partir de 768 px (tarjetas del panel y pasos en columnas).
+- [x] Hoja de estilos de impresión para los certificados, sin menús ni pie.
+
+## Desarrollo guiado por especificaciones con Kiro
+
+- **Especificaciones** en `.kiro/specs/donation-management-system/`: `requirements.md` (12 requisitos en formato EARS), `design.md` y `tasks.md`.
+- **Steering** en `.kiro/steering/`: convenciones, estructura, seguridad y privacidad, y accesibilidad y responsive.
+- **Hooks** en `.kiro/hooks/` y **subagentes** en `.kiro/agents/`.
+- Cada commit cita los requisitos que cubre, por ejemplo `feat: ... (Req 6.4, 11.1)`.
+
+## Diferencias con el diseño y limitaciones conocidas
+
+El prototipo se construyó en el tiempo del reto sobre un equipo sin el SDK de .NET 10 y sin acceso a NuGet. Por eso se aparta de `design.md` en estos puntos, que quedan como trabajo pendiente:
+
+- **.NET 9** en lugar de .NET 10. Basta con cambiar `<TargetFramework>` en `Donations.Web.csproj`.
+- **SQLite de Windows con consultas parametrizadas** en lugar de EF Core, y **un único administrador** en lugar de ASP.NET Core Identity con roles.
+- **Alta de donantes por la entidad**: no están el autorregistro, la verificación por correo ni el área del donante (requisitos 2.1, 3 y 6.7 del diseño).
+- **Sin estados de donación** (pendiente, confirmada, rechazada): las donaciones que registra la entidad se consideran recibidas.
+- **Contraseña del administrador** comparada en memoria, sin scrypt (requisito 6.3).
+- **Sin proyecto de pruebas automatizadas**: el flujo se ha comprobado con peticiones HTTP reales (acceso, validaciones, numeración, idempotencia, bloqueo, cabeceras y token antifalsificación).
+- Los textos legales y las menciones del certificado son borradores y deben revisarse con una asesoría fiscal.
