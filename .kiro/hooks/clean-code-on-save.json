@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Código limpio: comentar y evitar duplicados",
+      "trigger": "PostFileSave",
+      "description": "Al guardar un archivo de código, revisa que esté comentado, sin duplicados y limpio.",
+      "matcher": ".*\\.(js|jsx|ts|tsx|py|java|cs|go|rb|php|c|cpp|rs|vue|svelte)$",
+      "action": {
+        "type": "agent",
+        "prompt": "El usuario acaba de guardar un archivo de código. Revisa solo ese archivo y aplica cambios mínimos, sin alterar el comportamiento:\n1. Comentarios: agrega comentarios breves en español a funciones, clases y bloques de lógica no obvia (qué hacen y por qué). No comentes lo evidente ni dupliques el código en prosa.\n2. Duplicados: detecta código repetido dentro del archivo y en el resto del proyecto (busca funciones o bloques similares). Si hay duplicados, extrae una función o reutiliza la existente.\n3. Limpieza: elimina imports sin uso, código muerto, variables sin usar y console.log o prints de depuración. Mejora nombres confusos solo si es claro que ayuda.\n4. No cambies APIs públicas ni lógica. Si una refactorización es riesgosa o grande, no la hagas y menciónala en una línea.\nAl terminar, resume en una o dos líneas qué cambiaste. Si no hay nada que mejorar, no modifiques el archivo."
+      }
+    }
+  ]
+}
