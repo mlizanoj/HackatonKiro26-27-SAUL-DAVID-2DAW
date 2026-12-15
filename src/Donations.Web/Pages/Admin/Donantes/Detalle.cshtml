@@ -38,6 +38,41 @@
     }
 </section>
 
+@if (Model.IrpfEstimates.Count > 0)
+{
+    <section aria-labelledby="titulo-irpf">
+        <h2 id="titulo-irpf">Simulador de deducción en el IRPF</h2>
+        <p class="notice">
+            Estimación orientativa de la deducción en la cuota del IRPF, con los tramos y porcentajes configurados.
+            No sustituye al cálculo de la declaración ni tiene en cuenta el límite del 10 % de la base liquidable.
+        </p>
+        <div class="table-wrapper">
+            <table>
+                <caption>Deducción estimada por ejercicio</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Ejercicio</th>
+                        <th scope="col">Donado</th>
+                        <th scope="col">Donante recurrente</th>
+                        <th scope="col">Deducción estimada</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var estimate in Model.IrpfEstimates)
+                    {
+                        <tr>
+                            <th scope="row" data-label="Ejercicio">@estimate.Year</th>
+                            <td data-label="Donado" class="amount">@Money.Format(estimate.DonatedCents) €</td>
+                            <td data-label="Donante recurrente">@(estimate.IsRecurrent ? "Sí" : "No")</td>
+                            <td data-label="Deducción estimada" class="amount">@Money.Format(estimate.DeductionCents) €</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </section>
+}
+
 <section aria-labelledby="titulo-historico">
     <h2 id="titulo-historico">Histórico de donaciones</h2>
     @if (Model.Donations.Count == 0)

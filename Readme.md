@@ -39,7 +39,7 @@ La primera vez se cargan datos ficticios de demostración. Se controla con `Demo
 3. **Donantes → Registrar donante**: persona física (DNI o NIE) o jurídica (CIF), con información básica de privacidad y casilla de aceptación sin marcar.
 4. **Donaciones → Registrar donación**: fecha, importe y forma de pago.
 5. **Emitir certificado**: certificado individual numerado. **Imprimir certificado** abre el diálogo de impresión.
-6. **Donante → Ejercicio**: certificado anual con todas las donaciones del año y el total.
+6. **Donante**: histórico, simulador de deducción en el IRPF por ejercicio y certificado anual con todas las donaciones del año y el total. En los datos de demostración, Martín es donante recurrente.
 7. **Auditoría**: acciones sensibles con fecha, usuario y registro afectado.
 
 Para la vista móvil, abra las herramientas de desarrollo del navegador y elija un ancho de 320 px.
@@ -59,7 +59,8 @@ Para la vista móvil, abra las herramientas de desarrollo del navegador y elija 
 | Mejora | Panel de impacto con recaudación por mes | Hecho |
 | Mejora | Exportación a PDF | Pendiente: se imprime a PDF desde el navegador |
 | Mejora | Donaciones periódicas | Pendiente |
-| Desafío | Simulador IRPF y Modelo 182 | Pendiente |
+| Desafío | Simulador IRPF: 80 % de los primeros 250 €, 40 % del resto y 45 % para donantes recurrentes, configurable en `appsettings.json` | Hecho |
+| Desafío | Exportación para el Modelo 182 | Pendiente |
 
 ## Arquitectura
 

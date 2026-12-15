@@ -39,7 +39,12 @@ public sealed class DemoSeeder(EntityProfileService profiles, DonorService donor
         AddDonation(lucia, "25,00", today.AddDays(-10), PaymentMethod.Domiciliacion);
         AddDonation(martin, "150,00", today.AddDays(-5), PaymentMethod.Transferencia);
         AddDonation(company, "1.200,00", today.AddDays(-2), PaymentMethod.Transferencia);
-        AddDonation(martin, "30,00", today.AddMonths(-3), PaymentMethod.Efectivo);
+        AddDonation(martin, "30,00", today.AddDays(-20), PaymentMethod.Efectivo);
+        AddDonation(martin, "100,00", today.AddDays(-15), PaymentMethod.Tarjeta);
+
+        // Donaciones crecientes en los dos ejercicios anteriores: Martín es donante recurrente (Req 12.2).
+        AddDonation(martin, "40,00", today.AddYears(-2), PaymentMethod.Domiciliacion);
+        AddDonation(martin, "60,00", today.AddYears(-1), PaymentMethod.Domiciliacion);
     }
 
     private int AddDonor(DonorType type, string name, string? lastNames, string nif) =>
