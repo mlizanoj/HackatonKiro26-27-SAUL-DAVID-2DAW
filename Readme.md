@@ -134,6 +134,7 @@ src/Donations.Web/
 - **Steering** en `.kiro/steering/`: convenciones, estructura, seguridad y privacidad, y accesibilidad y responsive.
 - **Hooks** en `.kiro/hooks/` y **subagentes** en `.kiro/agents/`.
 - Cada commit cita los requisitos que cubre, por ejemplo `feat: ... (Req 6.4, 11.1)`.
+- **Trazabilidad**: [docs/trazabilidad.md](docs/trazabilidad.md) relaciona cada criterio de aceptación con el código que lo cumple.
 
 ## Diferencias con el diseño y limitaciones conocidas
 
