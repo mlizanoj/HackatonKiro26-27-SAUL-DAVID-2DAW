@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Actualizar documentación al completar una tarea",
+      "trigger": "PostTaskExec",
+      "description": "Tras ejecutar una tarea de tasks.md, actualiza el README y la tabla de trazabilidad requisito-código-prueba.",
+      "action": {
+        "type": "agent",
+        "prompt": "Se ha completado una tarea de tasks.md. Actualiza la documentación: (1) añade o ajusta en docs/trazabilidad.md una fila con el requisito, el fichero de código y la prueba que lo cubre; (2) si la tarea cambia cómo se arranca la app, las variables de entorno o la lista de comprobación de accesibilidad/responsive, actualiza Readme.md en su sección correspondiente; (3) confirma que la tarea está marcada en tasks.md. No documentes nada que no exista en el código. Redacta en español."
+      }
+    }
+  ]
+}

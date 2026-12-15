@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Generar tests al guardar código de dominio",
+      "trigger": "PostFileSave",
+      "description": "Al guardar un .cs de src/ (fuera de tests, migraciones y obj/bin), pide revisar o crear las pruebas xUnit/FsCheck correspondientes y citar el requisito.",
+      "matcher": "src[\\\\/](?!.*(Tests|Migrations|[\\\\/]obj[\\\\/]|[\\\\/]bin[\\\\/])).*\\.cs$",
+      "action": {
+        "type": "agent",
+        "prompt": "Se ha guardado un fichero de código de producción en src/. Comprueba si existe una prueba xUnit (o una propiedad FsCheck, si design.md define una Property para esta lógica) que cubra el comportamiento nuevo o modificado. Si falta, créala o actualízala en el proyecto de tests, citando en un comentario el requisito (p. ej. 'Req 4.7') o la propiedad ('Property 4') de .kiro/specs/donation-management-system/. Sigue las convenciones de .kiro/steering/. Ejecuta solo las pruebas afectadas con 'dotnet test --filter'. Si el cambio no tiene lógica comprobable (solo vistas o configuración), no crees nada y dilo en una línea."
+      }
+    }
+  ]
+}

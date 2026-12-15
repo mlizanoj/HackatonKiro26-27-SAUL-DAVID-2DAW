@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Revisar accesibilidad al guardar vistas",
+      "trigger": "PostFileSave",
+      "description": "Al guardar una vista Razor o CSS, comprueba los criterios WCAG 2.1 AA del steering.",
+      "matcher": "src[\\\\/].*\\.(cshtml|css)$",
+      "action": {
+        "type": "agent",
+        "prompt": "Se ha guardado una vista Razor o una hoja de estilos. Revísala contra .kiro/steering/accesibilidad-responsive.md: lang, jerarquía de encabezados, label en cada campo, errores vinculados con aria-describedby, alt en imágenes, foco visible, contraste 4,5:1, objetivos de 44 px y ausencia de desplazamiento horizontal a 320 px. Corrige directamente las infracciones que encuentres y menciona en una línea cuáles. Si no hay ninguna, no digas nada."
+      }
+    }
+  ]
+}
